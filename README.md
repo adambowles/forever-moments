@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/forever-moments-logo.webp" alt="Forever Moments camera logo" width="160">
+  <img src="assets/forever-moments-logo.png" alt="Forever Moments camera logo" width="160">
 </p>
 
 # Forever Moments 1.0.1
