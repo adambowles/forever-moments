@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/forever-moments-logo.webp" alt="Forever Moments camera logo" width="160">
+</p>
+
 # Forever Moments 1.0.1
 
 A standalone World of Warcraft: Forever addon that automatically takes screenshots of milestones and small discoveries. Designed to capture generously rather than miss moments. No dependencies, telemetry, or third-party libraries.
